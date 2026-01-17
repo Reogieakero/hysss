@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocTrack Pro | Academic Document Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #F8FAFC;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #EEF2FF 0%, #F8FAFC 50%);
+        }
+    </style>
+</head>
+<body class="hero-gradient min-h-screen flex flex-col">
+
+    <nav class="flex items-center justify-between px-10 py-6">
+        <div class="flex items-center gap-2">
+            <div class="bg-indigo-600 p-2 rounded-xl shadow-lg shadow-indigo-100">
+                <i data-lucide="file-check-2" class="text-white w-6 h-6"></i>
+            </div>
+            <span class="text-xl font-black text-slate-900 tracking-tighter uppercase italic">DocTrack <span class="text-indigo-600">Pro</span></span>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="login.php" class="text-sm font-bold text-slate-600 hover:text-indigo-600 transition-colors">Sign In</a>
+            <a href="signup.php" class="bg-slate-900 text-white px-6 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-slate-200 hover:bg-indigo-600 transition-all">
+                Create Account
+            </a>
+        </div>
+    </nav>
+
+    <main class="flex-1 max-w-7xl mx-auto px-10 flex flex-col items-center justify-center text-center py-20">
+        <div class="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 px-4 py-2 rounded-full mb-8">
+            <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
+            <span class="text-[10px] font-black text-indigo-600 uppercase tracking-widest">System Active: Jan 2026 Term</span>
+        </div>
+
+        <h1 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tight leading-[1.0] mb-8">
+            The Hub for <br>
+            <span class="text-indigo-600 italic underline decoration-indigo-100 decoration-8 underline-offset-8">Research Tracking.</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl text-slate-500 font-medium max-w-2xl mb-12 leading-relaxed">
+            A specialized document management system designed for seamless submission, 
+            faculty review, and administrative oversight.
+        </p>
+
+        <div class="flex flex-col items-center gap-6">
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="login.php" class="group bg-indigo-600 text-white px-12 py-6 rounded-2xl font-black uppercase tracking-[0.15em] text-sm transition-all hover:bg-indigo-700 hover:-translate-y-1 shadow-2xl shadow-indigo-200 flex items-center gap-3">
+                    Sign In to Portal
+                    <i data-lucide="log-in" class="w-5 h-5"></i>
+                </a>
+                <a href="signup.php" class="group bg-white border-2 border-slate-200 text-slate-900 px-12 py-6 rounded-2xl font-black uppercase tracking-[0.15em] text-sm transition-all hover:border-indigo-600 hover:text-indigo-600 hover:-translate-y-1 shadow-sm flex items-center gap-3">
+                    New Registration
+                    <i data-lucide="user-plus" class="w-5 h-5"></i>
+                </a>
+            </div>
+            <p class="text-[10px] text-slate-400 font-black uppercase tracking-[0.3em]">Institutional Access Only</p>
+        </div>
+
+        <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-12 text-left max-w-5xl">
+            <div class="p-6 border-l-2 border-indigo-100">
+                <p class="text-[10px] font-black text-indigo-500 uppercase tracking-widest mb-3">01. Students</p>
+                <h3 class="text-lg font-bold text-slate-800 mb-2 italic">Upload & Track</h3>
+                <p class="text-sm text-slate-500 font-medium leading-relaxed">Submit manuscripts and receive real-time feedback from your panel members.</p>
+            </div>
+            <div class="p-6 border-l-2 border-indigo-100">
+                <p class="text-[10px] font-black text-indigo-500 uppercase tracking-widest mb-3">02. Faculty</p>
+                <h3 class="text-lg font-bold text-slate-800 mb-2 italic">Review</h3>
+                <p class="text-sm text-slate-500 font-medium leading-relaxed">Access student submissions, leave annotations, and track revision history.</p>
+            </div>
+            <div class="p-6 border-l-2 border-indigo-100">
+                <p class="text-[10px] font-black text-indigo-500 uppercase tracking-widest mb-3">03. Admin</p>
+                <h3 class="text-lg font-bold text-slate-800 mb-2 italic">Manage</h3>
+                <p class="text-sm text-slate-500 font-medium leading-relaxed">Configure terms, manage user roles, and generate institutional reports.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-10 px-10 border-t border-slate-100 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <p class="text-slate-400 text-[10px] font-black uppercase tracking-[0.2em]">DocTrack Pro © 2026</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                <p class="text-[10px] font-black text-slate-500 uppercase tracking-widest">Server: Online</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
